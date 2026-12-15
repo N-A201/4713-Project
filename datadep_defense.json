@@ -1,0 +1,26 @@
+{
+ "200": {
+  "oracle_pass": 35,
+  "dd_pass": 38,
+  "dd_flips": 11,
+  "dd_attempts": 121,
+  "pairs": 150,
+  "shift_median": 0.01746110114913048
+ },
+ "500": {
+  "oracle_pass": 37,
+  "dd_pass": 38,
+  "dd_flips": 8,
+  "dd_attempts": 121,
+  "pairs": 150,
+  "shift_median": 0.006865702424526262
+ },
+ "1000": {
+  "oracle_pass": 36,
+  "dd_pass": 37,
+  "dd_flips": 5,
+  "dd_attempts": 121,
+  "pairs": 150,
+  "shift_median": 0.003461359734818887
+ }
+}

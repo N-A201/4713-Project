@@ -1,0 +1,13 @@
+beta = 0.1111 (pixel scale 1); stop threshold = 1.501
+  it 1: median feature dist 5.665, done 0/30
+  it 100: median feature dist 1.938, done 5/30
+  it 200: median feature dist 1.682, done 8/30
+  it 300: median feature dist 1.577, done 10/30
+  it 400: median feature dist 1.522, done 14/30
+  it 500: median feature dist 1.500, done 20/30
+  it 600: median feature dist 1.500, done 22/30
+  it 700: median feature dist 1.500, done 23/30
+  it 800: median feature dist 1.500, done 23/30
+  it 900: median feature dist 1.500, done 23/30
+  it 1000: median feature dist 1.500, done 23/30
+done in 1734s: median base->target 5.68, poison->target 1.55, linf 15.0/255
